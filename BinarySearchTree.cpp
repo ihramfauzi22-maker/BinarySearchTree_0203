@@ -10,7 +10,7 @@ public:
     Node *rightchild;
 
     // Constructor for the node class
-    node(string i, Node *1, Node *r)
+    Node(string i, Node *l, Node *r)
     {
         info = i;
         leftchild = l;
@@ -28,7 +28,7 @@ public:
         ROOT = NULL; // Initializing ROOT to NULL
     }
 
-    // insert a node in the binary search tree
+    // insert a Node in the binary search tree
     void insert(string element)
     {
         Node *newNode = new Node(element, NULL, NULL);
